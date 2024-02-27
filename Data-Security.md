@@ -1,8 +1,8 @@
-* Data classification
-* Data loss prevention (DLP)
-* Data privacy concepts and regulation (GDPR, CCPA)
-* Encryption standards
-* Password security
-* Protecting data at rest and in transit
+* Data Classification
+* Data Loss Prevention (DLP)
+* Data Privacy Concepts and Regulation (GDPR, CCPA)
+* Encryption Standards
+* Password Security
+* Protecting Data at Rest and in Transit
 * Public Key Infrastructure (PKI)
 * SSL/TLS
